@@ -17,7 +17,7 @@ public class Doorinteract : MonoBehaviour
            
             Destroy(hit.transform.gameObject);
             
-            Debug.Log("hit");
+            Debug.Log("hit door");
 
         }
         
