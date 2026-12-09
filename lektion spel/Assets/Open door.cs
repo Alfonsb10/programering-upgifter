@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Opendoor : MonoBehaviour
+/*public class Opendoor : MonoBehaviour
 {
     [SerializeField] private GameObject Door;
 
@@ -9,4 +9,4 @@ public class Opendoor : MonoBehaviour
         GameObject Door = GameObject.FindGameObjectWithTag("Door");
 
     }
-}
+}*/

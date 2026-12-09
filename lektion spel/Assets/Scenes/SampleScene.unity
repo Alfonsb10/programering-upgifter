@@ -380,6 +380,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2068077882906938180, guid: e7ebce17974ed1e46b8f9b5027471f21, type: 3}
+      propertyPath: DoorSpeed
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 2310803550662561915, guid: e7ebce17974ed1e46b8f9b5027471f21, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
